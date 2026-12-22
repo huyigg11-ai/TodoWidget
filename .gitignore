@@ -1,0 +1,6 @@
+.DS_Store
+build/
+.build/
+qa/
+Resources/AppIcon.iconset/
+*.swiftconstvalues
