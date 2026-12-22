@@ -54,7 +54,7 @@ Resources/    Info.plist、WidgetInfo.plist、entitlements、AppIcon.icns
 tools/        App Intents 元数据生成脚本（构建时使用）
 ```
 
-构建时会额外生成 `Metadata.appintents/`（App Intents 元数据）放进主 App 和小组件扩展，否则小组件里的勾选按钮在点击时无法找到 `ToggleTodoIntent`。生成器来自 MIT 许可的 xtool-on-linux 项目（`tools/appintents-gen.py`）。
+构建时会额外生成 `Metadata.appintents/`（App Intents 元数据）放进主 App 和小组件扩展，否则小组件里的勾选按钮在点击时无法找到 `ToggleTodoIntent`。生成器来自 MIT 许可的 xtool-on-linux 项目（`tools/appintents-gen.py`），声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 小组件扩展的三个必要条件（缺一不可，已在 `build.sh` 里配好）：
 
@@ -83,3 +83,9 @@ log stream --predicate 'process == "chronod" OR process == "TodoWidgetExtension"
 - 小组件内不能输入文字，只能用主 App 输入。
 - 适配 macOS 14 及以上（App Intents 交互式小组件要求）。
 - 无 iCloud 同步、无提醒/通知；数据只在本机。
+
+## 许可
+
+本项目采用 MIT License，见 [LICENSE](LICENSE)。
+
+第三方组件 `tools/appintents-gen.py` 与 `tools/appintents-protocols.json` 来自 [cyberneel/xtool-on-linux](https://github.com/cyberneel/xtool-on-linux)（MIT License，Copyright (c) 2026 cyberneel），完整声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
